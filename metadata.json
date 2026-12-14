@@ -1,0 +1,6 @@
+{
+  "name": "Nightway",
+  "description": "Retro PS1-style first-person late-night highway driving game with pixelated 320x180 rendering, traffic, fuel stops, and synth radio.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

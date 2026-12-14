@@ -1,0 +1,32 @@
+<resources>
+    <string name="app_name">Nightway</string>
+    <string name="game_subtitle">LATE NIGHT HIGHWAY</string>
+    <string name="play_drive">HIT THE HIGHWAY</string>
+    <string name="resume_drive">RESUME DRIVE</string>
+    <string name="restart_drive">RESTART TRIP</string>
+    <string name="main_menu">MAIN MENU</string>
+    <string name="controls_label">STEERING</string>
+    <string name="controls_touch">BUTTONS</string>
+    <string name="controls_tilt">TILT</string>
+    <string name="radio_label">RADIO</string>
+    <string name="audio_on">SOUND ON</string>
+    <string name="audio_muted">MUTED</string>
+    <string name="best_distance_label">BEST TRIP</string>
+    <string name="best_cash_label">BEST CASH</string>
+    <string name="pause_title">PULLED OVER</string>
+    <string name="trip_over_stranded">OUT OF FUEL</string>
+    <string name="trip_over_wrecked">ENGINE STALLED</string>
+    <string name="new_record">NEW RECORD</string>
+    <string name="refuel_button">REFUEL</string>
+    <string name="exit_ahead_notice">GAS EXIT AHEAD →</string>
+    <string name="pull_in_notice">STOP AT PUMP TO REFUEL</string>
+    <string name="steer_left_cd">Steer left</string>
+    <string name="steer_right_cd">Steer right</string>
+    <string name="gas_pedal_cd">Gas pedal</string>
+    <string name="brake_pedal_cd">Brake pedal</string>
+    <string name="gear_shifter_cd">Gear shifter</string>
+    <string name="pause_button_cd">Pause game</string>
+    <string name="blinker_button_cd">Toggle right blinker</string>
+    <string name="radio_button_cd">Switch radio station</string>
+    <string name="mute_button_cd">Toggle audio mute</string>
+</resources>
